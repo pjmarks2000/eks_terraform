@@ -1,8 +1,0 @@
-# Files
-terraform.tfstate.backup
-terraform.tfstate
-README.md
-.terraform.lock.hcl
-.terraform/providers/registry.terraform.io/hashicorp/aws/6.47.0/darwin_amd64/terraform-provider-aws_v6.47.0_x5
-.terraform/providers/registry.terraform.io/hashicorp/aws/6.47.0/darwin_amd64/LICENSE.txt
-.terraform/modules/modules.json
